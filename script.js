@@ -47,30 +47,6 @@ string.addEventListener("mouseleave", function (dets) {
   });
 });
 
-const tl = gsap.timeline({
-  //   repeat: -1,
-  //   yoyo: true,
-});
-
-tl.to("#box", {
-  x: 300,
-  duration: 1.5,
-  //   delay: 1.5,
-  rotate: 360,
-  backgroundColor: "red",
-  borderRadius: "50%",
-  //   scale: 1.5,
-  // repeat: -1,
-  // yoyo: true,
-});
-
-tl.from("#page1 h1", {
-  opacity: 0,
-  duration: 1,
-  delay: 2,
-  stagger: 0.5,
-});
-
 gsap.to("#page2 h1", {
   transform: "translate(-90%)",
   scrollTrigger: {

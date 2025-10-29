@@ -17,22 +17,7 @@ body {
   color: white;
 }
 
-#page1 {
-  height: 100%;
-  width: 100%;
-  background-color: blueviolet;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 50px;
-  flex-direction: column;
-}
 
-#box {
-  height: 400px;
-  width: 400px;
-  background-color: lightblue;
-}
 
 #page2 {
   height: 100%;
